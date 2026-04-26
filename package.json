@@ -1,14 +1,19 @@
 {
-  "name": "malbolge-line-tracker",
-  "displayName": "Malbolge line & modulo tracker",
-  "description": "Shows the current index of the character (c) and the ascii value of the character and its modulo final value.",
-  "version": "0.0.1",
+  "name": "malbolge-tracker",
+  "displayName": "Malbolge Tracker",
+  "description": "Shows additional information to make programming in Malbolge somewhat possible.",
+  "version": "0.0.3",
   "publisher": "MCvojtik",
+  "icon": "images/icon.png",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/MCvojtik/malbolge-tracker"
+  },
   "engines": {
     "vscode": "^1.116.0"
   },
   "categories": [
-    "Other"
+    "Programming Languages"
   ],
   "main": "./out/extension.js",
   "activationEvents": [
@@ -18,7 +23,7 @@
     "languages": [
       {
         "id": "malbolge",
-        "extensions": [".mal"],
+        "extensions": [".mal", ".mb"],
         "aliases": ["Malbolge"]
       }
     ]

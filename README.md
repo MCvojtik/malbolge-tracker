@@ -1,23 +1,20 @@
 # Malbolge tracker
 
-Tracks stuff.
+Makes programming with Malbolge at least somewhat bearable and far easier by eliminating the need for you to mentally keep track of all the current and modulo final value.
+
+![Code showcase](images/codeShowcase.png)
 
 ## Features
 
-- Yes
-
-> Tip: Example
+Does following stuff for all **.mal** & **.ml** files:
+- Automatically puts all characters on new lines.
+- Counts the amount of characters you have and according to that it displays their index.
+- Displays the ascii value of the character + the index and does the modulo 94 operation on it.
+- Displays the instruction that the value above corresponds to.
 
 ## Requirements
 
-No requirements.
-
-## Extension Settings
-
-This extension contributes the following settings:
-
-* `myExtension.enable`: Enable/disable this extension.
-* `myExtension.thing`: Set to `blah` to do something.
+Default stuff that every extension requires I guess.
 
 ## Known Issues
 
