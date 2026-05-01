@@ -27,6 +27,14 @@
         "extensions": [".mal", ".mb"],
         "aliases": ["Malbolge"]
       }
+    ],
+    "keybindings": [
+      {
+        "command": "malbolgeTracker.copyClean",
+        "key": "ctrl+c",
+        "mac": "cmd+c",
+        "when": "editorLangId == malbolge && editorTextFocus"
+      }
     ]
   },
   "scripts": {

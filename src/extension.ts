@@ -11,7 +11,7 @@ const decorationType = vscode.window.createTextEditorDecorationType({
 
 const headerDecorationType = vscode.window.createTextEditorDecorationType({
     after: {
-        color: '#4CAF50',
+        color: '#888888',
         fontWeight: 'bold',
         margin: '0 0 0 1em',
         textDecoration: 'none; white-space: pre;'
@@ -97,6 +97,21 @@ const getWebviewContent = (): string => {
 export function activate(context: vscode.ExtensionContext) {
     let asciiPanel: vscode.WebviewPanel | undefined = undefined;
 
+    const copyCleanCommand = vscode.commands.registerCommand('malbolgeTracker.copyClean', () => {
+        const editor = vscode.window.activeTextEditor;
+        if (!editor) return;
+
+        let copiedText = '';
+        for (const selection of editor.selections) {
+            const rawText = editor.document.getText(selection);
+            copiedText += rawText.replace(/\s/g, '');
+        }
+
+        vscode.env.clipboard.writeText(copiedText);
+    });
+
+    context.subscriptions.push(copyCleanCommand);
+
     const checkAndManagePanel = () => {
         const hasMalbolge = vscode.window.visibleTextEditors.some(e => e.document.languageId === 'malbolge');
         
@@ -158,7 +173,7 @@ export function activate(context: vscode.ExtensionContext) {
                 decorations.push({
                     range,
                     renderOptions: {
-                        after: { contentText: `[c: ${charIndex.toString().padEnd(4)} | inst: ${instruction.toString().padEnd(2)} | ${instName}]` }
+                        after: { contentText: `[ ${charIndex.toString().padEnd(4)} | ${instruction.toString().padEnd(2)} | ${instName}]` }
                     }
                 });
                 charIndex++;
