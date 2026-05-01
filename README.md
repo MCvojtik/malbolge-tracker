@@ -8,8 +8,10 @@ Makes programming with Malbolge at least somewhat bearable and far easier by eli
 
 Does following stuff for all **.mal** & **.ml** files:
 - Automatically puts all characters on new lines.
+- Automatically opens new tab with all ASCII characters and their values.
 - Counts the amount of characters you have and according to that it displays their index.
 - Displays the ascii value of the character + the index and does the modulo 94 operation on it.
+- Displays all numbers & their corresponding instructions before any code.
 - Displays the instruction that the value above corresponds to.
 
 ## Requirements

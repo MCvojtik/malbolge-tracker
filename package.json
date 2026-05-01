@@ -2,7 +2,7 @@
   "name": "malbolge-tracker",
   "displayName": "Malbolge Tracker",
   "description": "Shows additional information to make programming in Malbolge somewhat possible.",
-  "version": "0.0.3",
+  "version": "0.0.5",
   "publisher": "MCvojtik",
   "icon": "images/icon.png",
   "repository": {
@@ -20,6 +20,7 @@
     "onLanguage:malbolge"
   ],
   "contributes": {
+
     "languages": [
       {
         "id": "malbolge",
