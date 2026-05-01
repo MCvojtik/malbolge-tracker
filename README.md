@@ -8,6 +8,7 @@ Makes programming with Malbolge at least somewhat bearable and far easier by eli
 
 Does following stuff for all **.mal** & **.ml** files:
 - Automatically puts all characters on new lines.
+  - Selecting all characters and copying them via Ctrl+C removes all the new lines.
 - Automatically opens new tab with all ASCII characters and their values.
 - Counts the amount of characters you have and according to that it displays their index.
 - Displays the ascii value of the character + the index and does the modulo 94 operation on it.
